@@ -72,6 +72,10 @@ details p { padding: 4px 0 8px; max-width: 38em; }
 .more { padding-top: 6px; font-weight: 600; }
 .prose { display: grid; gap: 16px; max-width: 36em; }
 
+/* CV viewer. Phones and tablets only preview page one, so they get the button instead. */
+.viewer { display: block; width: calc(100% - 2 * var(--gutter)); height: 92vh; min-height: 640px; margin: clamp(28px, 4vw, 48px) var(--gutter) 0; border: 1px solid var(--line); }
+@media (max-width: 620px), (hover: none) and (pointer: coarse) { .viewer { display: none; } }
+
 footer {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 32px;
   margin: clamp(48px, 7vw, 88px) var(--gutter) 0; padding: 24px 0 40px;
