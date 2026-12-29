@@ -67,6 +67,8 @@ section:not(.hero) > :not(h2) { grid-column: 2; }
 .links a, summary { font-weight: 600; padding: 6px 0; }
 summary { cursor: pointer; width: fit-content; }
 details p { padding: 4px 0 8px; max-width: 38em; }
+.links .button { margin-top: 18px; padding: 10px 20px; background: var(--ink); color: #fff; text-decoration: none; }
+.links .button:hover { text-decoration: underline; }
 .more { padding-top: 6px; font-weight: 600; }
 .prose { display: grid; gap: 16px; max-width: 36em; }
 
